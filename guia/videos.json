@@ -1,0 +1,35 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "EWgPZuJy5lE",
+   "titulo": "REA: la IA que analiza programas sin tener el código fuente",
+   "data": "2026-10-16",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "es",
+   "fonte": "manual"
+  },
+  {
+   "id": "B9D1phZJXWM",
+   "titulo": "Clone um app com IA em 4 passos e deixe as funções do seu jeito",
+   "data": "2026-10-12",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "dwxV0xXdElk",
+   "titulo": "Agora dá pra CLONAR o app que você usa todo dia (com um agente de IA)",
+   "data": "2026-10-11",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
